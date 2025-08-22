@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Welcome Email</title>
+  </head>
+  <body style="font-family: Arial, sans-serif; margin:0; padding:0; background-color:#f4f4f4;">
+    <div style="padding:20px;">
+      <div style="background:#ffffff; padding:20px; border-radius:8px; max-width:600px; margin:0 auto;">
+        <h2 style="color:#333;">Hello <%= name %> 👋</h2>
+        <p style="color:#555;">Welcome to our platform. We're glad to have you!</p>
+        <!-- Use a hosted image URL or attach image via Nodemailer -->
+        <img src="https://cdn.pixabay.com/photo/2023/02/02/15/52/welcome-7763149_1280.png" 
+             alt="Welcome Image" 
+             style="max-width:100%; height:auto; border-radius:6px;">
+        <p style="color:#555;">Here are some details about your account:</p>
+        <p style="color:#333;">Your registered email is: <b><%= email %></b></p>
+      </div>
+    </div>
+  </body>
+</html>
